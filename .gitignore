@@ -1,0 +1,4 @@
+.vercel
+*.pem
+.tmp-video/
+node_modules/
